@@ -27,5 +27,6 @@ Consulta el archivo [LICENSE](LICENSE) para ver el texto completo.
 El código se ofrece "tal cual", sin garantías de ningún tipo, y el usuario lo utiliza bajo su propio riesgo. El autor no se hace responsable de daños causados por el uso de este software o hardware asociado.
 
 ---
-**Autor:** Alejandro Rebolledo (arebolledo@udd.cl)
+**Autor:** Francisco Fuentes
+**Editor:** Alejandro Rebolledo (arebolledo@udd.cl)
 **Fecha:** Marzo 2026
